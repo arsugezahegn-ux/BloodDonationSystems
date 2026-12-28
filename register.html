@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | BloodConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🩸 BloodConnect</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="auth-section">
+
+    <div class="auth-card register-card">
+
+        <div class="auth-icon">❤️</div>
+
+        <span class="section-label">JOIN OUR COMMUNITY</span>
+
+        <h2>Create Your Account</h2>
+
+        <p class="auth-description">
+            Join BloodConnect today. Your small action can make a big difference.
+        </p>
+
+        <form id="registerForm">
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password"
+                   placeholder="Create a password" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label for="role">Choose Account Type</label>
+
+            <select id="role" required>
+                <option value="">Select Account Type</option>
+                <option value="DONOR">Blood Donor</option>
+                <option value="RECIPIENT">Blood Recipient</option>
+                <option value="HOSPITAL">Hospital Staff</option>
+            </select>
+
+            <button type="submit" class="main-btn auth-btn">
+                Create Account →
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+        <div class="auth-footer">
+            Already have an account?
+            <a href="login.html">Login Here</a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <div class="logo">🩸 BloodConnect</div>
+    <p>Connecting Hearts. Saving Lives.</p>
+    <p>© 2026 BloodConnect. Every Drop Counts ❤️</p>
+</footer>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>
